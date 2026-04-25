@@ -1,0 +1,29 @@
+{
+  "slug": "saas-acquisition-funnel-playbook",
+  "title": "The 2026 SaaS Customer Acquisition Funnel Playbook",
+  "fileLabel": "2026 SaaS Customer Acquisition Funnel Playbook",
+  "hook": "A tactical SaaS acquisition funnel operating manual built for solo founders, small teams, and agencies launching or scaling a SaaS in 2026. The PLG vs SLG vs hybrid decision tree. The five trial models compared (freemium, opt-in, opt-out, reverse trial, paid trial) with conversion benchmarks for each. The activation mechanics that drive the 18.3% faster time-to-value PLG companies report. Pricing page anatomy. The 14-day trial email sequence. The CAC payback math. NRR engineering. Compliance for SaaS continuity offers in 2026.",
+  "benefits": [
+    "The PLG vs SLG vs hybrid decision tree by ACV, sales cycle, and product complexity. When PLG works, when it does not, and when both motions running together is right.",
+    "The five trial models compared: freemium (2.6% organic median), opt-in trial (18.2% average), opt-out trial (48.8% average), reverse trial (10 to 40% conversion lift), and paid $1 trial. With when to use each.",
+    "Funnel conversion math worked through: visitor to trial to activated to paid to expanded. CAC payback formula. LTV:CAC math. NRR engineering. With benchmarks at SMB, mid-market, and enterprise tiers.",
+    "The activation playbook: the 90-minute window that decides 80% of trial conversions. Role-based feature gating. The 5 to 7 activation events that predict paid conversion across categories.",
+    "Pricing page anatomy with copy templates: tier names, feature comparison, social proof, urgency, the SaaS equivalent of an OTO. Plus the 4 pricing structures that work in 2026 (per-seat, usage-based, hybrid, value-based).",
+    "The 14-day trial email sequence with subject lines and body templates. Day 0 setup, day 3 activation nudge, day 7 expansion offer, day 11 last-chance, day 14 conversion-or-downgrade.",
+    "Compliance and tracking: FTC Click-to-Cancel state-level enforcement, Amazon $2.5B Prime dark pattern settlement implications for SaaS, Stripe chargeback math, dispute prevention copy.",
+    "The 12 most common 2026 SaaS acquisition failures. From PLG that should be SLG, to freemium that is too generous, to onboarding that misses the 90-minute window, to expansion math that ignores NRR."
+  ],
+  "squeezeTitle": "The 2026 SaaS Acquisition Playbook",
+  "squeezeBullets": [
+    "PLG vs SLG vs hybrid decision tree by ACV, sales cycle, and product complexity. When each motion wins",
+    "Five trial models compared: freemium (2.6%), opt-in (18.2%), opt-out (48.8%), reverse trial, paid $1 trial",
+    "Activation playbook: the 90-minute window that decides 80 percent of trial conversions"
+  ],
+  "description": "SaaS acquisition mechanics shifted measurably in the last twelve months. Median B2B trial-to-paid conversion sits at 18.5%, but opt-in trials (no card) average 18.2% while opt-out trials (card required) average 48.8%, and elite companies reach 60%+ on opt-out. Freemium organic free-to-paid conversion stabilized at 2.6% median, with healthy products at 3 to 5% and high-intent vertical SaaS at 5 to 15%. The reverse trial pattern (Notion, Figma, Linear, Loom) lifts conversion 10 to 40% over plain freemium. Net Revenue Retention benchmarks: 108% median, 130%+ best-in-class. The Amazon $2.5 billion Prime dark pattern settlement in September 2025 reset the bar on subscription clarity, with second-order implications for SaaS continuity flows. The FTC Click-to-Cancel rule was vacated in July 2025, then reissued as an ANPRM on January 30, 2026; California, New York, and other states maintain their own equivalents.\n\nWhat all of this means for the operator running a SaaS funnel in 2026:\n\nThe trial model decision is now the single biggest lever in your acquisition stack. Pick wrong and you suppress conversion by 30 to 50 percentage points. The activation moment matters more than ever; PLG companies report the first 90 minutes of user activity decide most of the trial outcome. NRR is now part of the acquisition conversation, not the retention conversation, because expansion revenue compounds CAC payback in ways the acquisition team needs to track.\n\nThis playbook is the small-operator update. Eight parts, all tactical, all built for solo founders, small teams, and agencies launching or scaling a SaaS in 2026.\n\nPart 1, The 2026 SaaS Acquisition Reality.\n\nPart 2, Acquisition Model Decision Tree. PLG vs SLG vs hybrid. The five trial models with when to use each.\n\nPart 3, Funnel Conversion Math. CAC payback, LTV:CAC, NRR. Benchmarks at SMB, mid-market, enterprise.\n\nPart 4, The Self-Serve Funnel. Visitor to trial to activated to paid to expanded. Page-by-page specs.\n\nPart 5, Activation Mechanics. The 90-minute window. Role-based feature gating. The 5 to 7 activation events that predict paid.\n\nPart 6, Pricing + Packaging. Page anatomy. Tier names. Per-seat, usage, hybrid, value-based. The SaaS equivalent of an OTO.\n\nPart 7, The 14-Day Trial Email Sequence. Day 0 to day 14 with subject lines and body templates.\n\nPart 8, Compliance + 12 Common 2026 Failures. State-level Click-to-Cancel, Amazon settlement implications, Stripe chargeback math, the failures and the fix for each.\n\nWritten for solo founders, in-house growth, and agency operators running SaaS acquisition in 2026.\n\nIncluded as a printable PDF and a duplicatable Notion reference.",
+  "emailSubject": "Your 2026 SaaS Acquisition Funnel Playbook is ready",
+  "githubUrl": "https://github.com/AI-BrandFactory/saas-acquisition-funnel-playbook",
+  "notionUrl": "https://massiveimpact.notion.site/The-2026-SaaS-Customer-Acquisition-Funnel-Playbook-34cfb27e66348143b880e37bcfad8b70",
+  "notionIcon": "🔁",
+  "isPublished": true,
+  "githubRepo": "saas-acquisition-funnel-playbook"
+}
